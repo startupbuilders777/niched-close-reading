@@ -14,6 +14,10 @@ Read one story aloud. Ask each person to write the strongest claim they can defe
 
 Choose **Print all three + key** for a worksheet with a separate answer key. Links to a story open at the beginning, with no answers attached.
 
+## For two voices
+
+[Can the crowd hurt you?](https://startupbuilders777.github.io/niched-close-reading/crito.html) pairs a passage from Plato’s *Crito* in Benjamin Jowett’s translation with discussion notes and a reading-time comparison for five works. [Download the two-page handout](https://startupbuilders777.github.io/niched-close-reading/crito-reading-club.pdf) to separate the reader’s sheet from the discussion guide.
+
 ## Running it offline
 
 Download these files together and open `index.html` in a browser. No build, accounts, analytics, remote fonts or network requests are needed to solve the puzzles. The HTML holds all three stories and explanations. JavaScript adds the cover, answer choices and print layout. The buttons for copying a link and printing use browser features. No answers are stored.
